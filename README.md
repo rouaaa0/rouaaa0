@@ -20,5 +20,6 @@ The same app written twice, natively on iOS and Android, on one NestJS API. Club
 - [fraud-detection-mlops](https://github.com/rouaaa0/fraud-detection-mlops): credit-card fraud model with SHAP explanations, served with FastAPI
 - [plant-disease-detector](https://github.com/rouaaa0/plant-disease-detector): 98.8% on lab photos, 18% in the field, and how I got it to 67%
 - [gpt-from-scratch](https://github.com/rouaaa0/gpt-from-scratch): a small ChatGPT-style app that runs on a laptop
+- [PotionRush](https://github.com/rouaaa0/PotionRush): a 3D game in Unity (C#). Gather ingredients, brew potions at the cauldron, keep away from the forest monster
 
 [LinkedIn](https://www.linkedin.com/in/abderrahim-roua-985b661ab/)
