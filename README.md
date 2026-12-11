@@ -7,7 +7,7 @@ From February 2027 I'm looking for a PFE internship in mobile development.
 #### Work
 
 **[TrendAI](https://github.com/PIM-TrendAi/trendai-frontend)** <sub>· Flutter, Riverpod, Django</sub>  
-Tracks what's trending on TikTok, Instagram, YouTube, Facebook and Threads, then writes a script and generates a video from it. University project. [app](https://github.com/PIM-TrendAi/trendai-frontend) · [api](https://github.com/PIM-TrendAi/trendai-backend)
+Tracks what's trending on TikTok, Instagram, YouTube, Facebook and Threads, then writes a script and generates a video from it. Built during my internship at Ant Hive Technical Solutions. [app](https://github.com/PIM-TrendAi/trendai-frontend) · [api](https://github.com/PIM-TrendAi/trendai-backend)
 
 **Chery Tunisie SAV** <sub>· Flutter, Django, WebSocket</sub>  
 Booking app for Chery's after-sales centres: SMS login, slot booking, complaints with chat, live updates for staff. Built during my internship. The code belongs to Chery, so it's private.
